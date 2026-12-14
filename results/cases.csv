@@ -1,0 +1,3 @@
+image_path,State,Sampling_Date,split,route,actual_Dry_Green_g,pred_Dry_Green_g,actual_Dry_Clover_g,pred_Dry_Clover_g,actual_Dry_Dead_g,pred_Dry_Dead_g,actual_GDM_g,pred_GDM_g,actual_Dry_Total_g,pred_Dry_Total_g,error
+train/ID554314721.jpg,NSW,2015/1/15,new_state,dino_pooled,50.9,14.693244481584816,0.0,18.121317434564077,2.7,10.831633549318843,50.9,32.81456191614889,53.6,43.646195465467734,9.953804534532267
+train/ID384648061.jpg,NSW,2015/10/6,new_state,dino_pooled,157.9836,40.352406466841785,0.0,7.412283362515953,27.7164,22.36831861356696,157.9836,47.764689829357735,185.7,70.13300844292469,115.5669915570753

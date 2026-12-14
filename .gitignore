@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/original/
+/fixed_data/
+/train/
+/train.csv
+/figures/
+*.pdf
+*.tex
+*.log

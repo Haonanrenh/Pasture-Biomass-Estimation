@@ -1,0 +1,8 @@
+* text=auto
+*.csv text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.joblib binary
+*.jpg binary
+*.pth binary
+*.safetensors binary
